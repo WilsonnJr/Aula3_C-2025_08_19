@@ -1,0 +1,14 @@
+C:\Users\wilso\OneDrive\Documentos\C#\Aula3_C#2025_08_19\bin\Debug\net9.0\Aula3_C#2025_08_19.exe
+C:\Users\wilso\OneDrive\Documentos\C#\Aula3_C#2025_08_19\bin\Debug\net9.0\Aula3_C#2025_08_19.deps.json
+C:\Users\wilso\OneDrive\Documentos\C#\Aula3_C#2025_08_19\bin\Debug\net9.0\Aula3_C#2025_08_19.runtimeconfig.json
+C:\Users\wilso\OneDrive\Documentos\C#\Aula3_C#2025_08_19\bin\Debug\net9.0\Aula3_C#2025_08_19.dll
+C:\Users\wilso\OneDrive\Documentos\C#\Aula3_C#2025_08_19\bin\Debug\net9.0\Aula3_C#2025_08_19.pdb
+C:\Users\wilso\OneDrive\Documentos\C#\Aula3_C#2025_08_19\obj\Debug\net9.0\Aula3_C#2025_08_19.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\wilso\OneDrive\Documentos\C#\Aula3_C#2025_08_19\obj\Debug\net9.0\Aula3_C#2025_08_19.AssemblyInfoInputs.cache
+C:\Users\wilso\OneDrive\Documentos\C#\Aula3_C#2025_08_19\obj\Debug\net9.0\Aula3_C#2025_08_19.AssemblyInfo.cs
+C:\Users\wilso\OneDrive\Documentos\C#\Aula3_C#2025_08_19\obj\Debug\net9.0\Aula3_C#2025_08_19.csproj.CoreCompileInputs.cache
+C:\Users\wilso\OneDrive\Documentos\C#\Aula3_C#2025_08_19\obj\Debug\net9.0\Aula3_C#2025_08_19.dll
+C:\Users\wilso\OneDrive\Documentos\C#\Aula3_C#2025_08_19\obj\Debug\net9.0\refint\Aula3_C#2025_08_19.dll
+C:\Users\wilso\OneDrive\Documentos\C#\Aula3_C#2025_08_19\obj\Debug\net9.0\Aula3_C#2025_08_19.pdb
+C:\Users\wilso\OneDrive\Documentos\C#\Aula3_C#2025_08_19\obj\Debug\net9.0\Aula3_C#2025_08_19.genruntimeconfig.cache
+C:\Users\wilso\OneDrive\Documentos\C#\Aula3_C#2025_08_19\obj\Debug\net9.0\ref\Aula3_C#2025_08_19.dll
